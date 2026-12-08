@@ -1,0 +1,45 @@
+/* Free pages (/free and /free/<word>). Uses the site's --accent, --bg and --panel colors. */
+.freeWrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+.freeBack { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #a89a8b; margin-bottom: 36px; }
+.freeEyebrow { font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+.freeTitle { font-size: clamp(36px, 7vw, 64px); line-height: 0.98; margin-bottom: 18px; }
+.freeLead { font-size: 18px; line-height: 1.55; color: #d9cfc4; margin-bottom: 36px; }
+
+.freeList { list-style: none; display: grid; gap: 12px; margin-bottom: 48px; }
+.freeItem { display: grid; grid-template-columns: 110px 1fr; gap: 18px; align-items: start; padding: 20px; background: var(--panel); border: 1px solid #2a231e; border-radius: 14px; transition: border-color 0.2s; }
+.freeItem:hover { border-color: var(--accent); color: inherit; }
+.freeWord { font-size: 26px; color: var(--accent); line-height: 1; }
+.freeItem strong { display: block; font-size: 17px; margin-bottom: 6px; }
+.freeItemSub { display: block; font-size: 14px; line-height: 1.5; color: #a89a8b; }
+
+.freeCard { background: var(--panel); border: 1px solid #2a231e; border-radius: 14px; padding: 24px; margin-bottom: 16px; }
+.freeCardTitle { font-size: 18px; font-weight: 700; margin-bottom: 14px; }
+.freeText { font-size: 16px; line-height: 1.6; color: #d9cfc4; }
+.freeSteps { padding-left: 22px; display: grid; gap: 10px; font-size: 16px; line-height: 1.55; color: #d9cfc4; }
+.freeSteps li::marker { color: var(--accent); font-weight: 700; }
+.freePromptRow { display: flex; gap: 12px; align-items: flex-start; }
+.freePrompt { flex: 1; white-space: pre-wrap; font-family: ui-monospace, Menlo, monospace; font-size: 14px; line-height: 1.6; color: #ece7e1; background: #0f0d0c; border: 1px solid #2a231e; border-radius: 10px; padding: 16px; }
+.freeCopy { flex: none; background: var(--accent); color: #120c07; border: 0; border-radius: 8px; padding: 10px 14px; font-weight: 700; font-size: 13px; cursor: pointer; }
+.freeNote { display: block; margin-top: 10px; font-size: 14px; line-height: 1.5; color: #a89a8b; }
+.freeLinks { list-style: none; display: grid; gap: 16px; }
+.freeLinks a { font-size: 17px; font-weight: 600; color: var(--accent); }
+
+.freeSources { margin: 32px 0; padding-top: 24px; border-top: 1px solid #2a231e; }
+.freeSources ul { padding-left: 18px; display: grid; gap: 8px; font-size: 14px; color: #a89a8b; }
+.freeSources a { text-decoration: underline; text-underline-offset: 3px; }
+
+.vault { margin-top: 40px; padding: 28px; border-radius: 16px; border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 12%, var(--panel)), var(--panel)); }
+.vaultTitle { font-size: clamp(26px, 5vw, 38px); line-height: 1; margin-bottom: 12px; }
+.vaultText { font-size: 16px; line-height: 1.55; color: #d9cfc4; margin-bottom: 18px; }
+.vaultForm { display: flex; flex-wrap: wrap; gap: 10px; }
+.vaultInput { flex: 1 1 220px; min-width: 0; padding: 15px 16px; border-radius: 10px; border: 1px solid #3a3029; background: #0f0d0c; color: #ece7e1; font-size: 16px; }
+.vaultBtn { border: 0; cursor: pointer; border-radius: 10px; }
+.vaultNote { width: 100%; font-size: 14px; color: #a89a8b; }
+
+.freeFoot { margin-top: 48px; font-size: 13px; color: #6f6356; }
+.freeFoot a { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 520px) {
+  .freeItem { grid-template-columns: 1fr; gap: 8px; }
+  .freePromptRow { flex-direction: column; }
+}
